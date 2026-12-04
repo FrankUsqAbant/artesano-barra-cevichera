@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { NEGOCIO } from '../data/negocio';
+import { asset } from '../lib/asset';
 import { Antetitulo, Boton } from './ui';
 
 function Dato({ k, v, det, consultar, href, cls = '' }: { k: ReactNode; v: string; det?: string; consultar?: boolean; href?: string; cls?: string }) {
@@ -25,6 +26,7 @@ export function Visitanos() {
           <Antetitulo num="04" className="acento">Visítanos</Antetitulo>
           <h2 id="visita-titulo" className="t-display-l">{NEGOCIO.direccion}</h2>
           <p className="t-titular-ital acento">{NEGOCIO.barrio}</p>
+          <figure className="visita__fachada"><img src={asset('img/fachada.webp')} alt="Fachada amarilla de Artesano con su letrero en el Jr. Chepén" width="640" height="800" loading="lazy" /><figcaption className="t-etq-s muted">Así nos reconoces · Instagram del local</figcaption></figure>
           <ul className="visita__lista">
             <Dato k={<><span className="solo-escritorio">Martes a domingo</span><span className="solo-movil">Mar a dom</span></>} v="11:00 – 16:00" />
             <Dato k="Lunes" v="Por confirmar" consultar />

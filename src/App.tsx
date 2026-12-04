@@ -3,6 +3,7 @@ import { BannerDemo, Cabecera } from './components/Cabecera';
 import { Hero } from './components/Hero';
 import { CartaDelDia } from './components/CartaDelDia';
 import { LaCarta } from './components/LaCarta';
+import { Galeria } from './components/Galeria';
 import { Sabado } from './components/Sabado';
 import { Visitanos } from './components/Visitanos';
 import { Pie } from './components/Pie';
@@ -28,6 +29,7 @@ export default function App() {
           <CartaDelDia />
           <LaCarta />
           
+          <Galeria />
           <Sabado />
           <Ladrillo />
           <Visitanos />

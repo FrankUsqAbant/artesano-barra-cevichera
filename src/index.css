@@ -437,3 +437,6 @@ html:not(.reduce-motion) .hoja-capa--abierta .hoja-velo { animation: velo var(--
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+.visita__fachada { display: flex; flex-direction: column; gap: 10px; max-width: 360px; }
+.visita__fachada img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
