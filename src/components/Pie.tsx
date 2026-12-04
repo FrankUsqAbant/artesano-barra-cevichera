@@ -33,9 +33,7 @@ export function Pie() {
         </div>
         <hr className="pie__div" />
         <div className="pie__legal t-cuerpo-s">
-          {/* Razón social y RUC FICTICIOS (datos de ejemplo para la demo). Reemplazar solo con lo que entregue el negocio. */}
-          <p>© 2026 Artesano · Barra Cevichera · {NEGOCIO.razonSocial} · RUC {NEGOCIO.ruc} <span className="pie__ejemplo">(datos de ejemplo)</span></p>
-          <p>Fotos: portadas de reels del Instagram del local, pendientes de permiso · <a href={NEGOCIO.demoUrl} target="_blank" rel="noopener noreferrer">Demo de diseño por abanto.dev · no es el sitio oficial</a></p>
+          <p>© 2026 Artesano · Barra Cevichera · Fotos del Instagram del local · <a href={NEGOCIO.demoUrl} target="_blank" rel="noopener noreferrer">Demo de diseño por abanto.dev · no es el sitio oficial</a></p>
         </div>
       </div>
     </footer>
