@@ -1,24 +1,7 @@
 import { MSJ, waLink } from '../data/negocio';
 import { asset } from '../lib/asset';
-import { abierta, useReloj } from '../lib/reloj';
+import { useReloj } from '../lib/reloj';
 import { Antetitulo, Boton, Sello } from './ui';
-
-/** Ticket «Hoy» del hero: cuenta regresiva compacta o el estado del día. */
-function TicketHoy({ movil }: { movil?: boolean }) {
-  const r = useReloj();
-  const abre = abierta(r.estado);
-  const lbl = abre ? 'La cocina cierra en' : r.estado === 'lunes' ? 'Horario del lunes' : r.estado === 'antes' ? 'La cocina abre a las' : 'Cocina cerrada · volvemos a las';
-  const valor = abre ? `${r.hh}:${r.mm}:${r.ss}` : r.estado === 'lunes' ? 'Por confirmar' : '11:00';
-  return (
-    <div className={`ticket${movil ? ' ticket--movil' : ''}`} data-hero-in>
-      <div className="ticket__textos">
-        <p className="t-etq-s ticket__fecha">Hoy · {r.fecha.toLowerCase()}</p>
-        <p className="t-ui-s ticket__lbl">{lbl}</p>
-      </div>
-      <p className={`ticket__tiempo${r.estado === 'lunes' ? ' ticket__tiempo--txt' : ''}`} aria-hidden={abre ? 'true' : undefined}>{valor}</p>
-    </div>
-  );
-}
 
 export function Hero() {
   const r = useReloj();
@@ -57,7 +40,6 @@ export function Hero() {
             <figcaption className="etq-foto t-etq-s">Ceviche mixto</figcaption>
           </figure>
           <div className="hero__columna">
-            <TicketHoy />
             <figure className="hero__foto2" data-hero-in>
               {/* Nombre exacto del plato por confirmar con el local: no se rotula. */}
               <img src={asset('img/arroz-cuadrado.webp')} alt="Plato de arroz con langostinos de la barra" width="640" height="640" loading="lazy" />
@@ -65,7 +47,6 @@ export function Hero() {
           </div>
         </div>
       </div>
-      <TicketHoy movil />
     </section>
   );
 }

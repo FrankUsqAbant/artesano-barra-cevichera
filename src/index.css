@@ -171,7 +171,7 @@ html:not(.reduce-motion) .cuenta__cifra { animation: cifra 0.24s ease-out; displ
 .hero__foto img, .hero__foto2 img { width: 100%; height: 100%; object-fit: cover; }
 .hero__foto .etq-foto { position: absolute; left: 16px; bottom: 16px; }
 .hero__columna { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
-.hero__foto2 { aspect-ratio: 296 / 248; overflow: hidden; }
+.hero__foto2 { aspect-ratio: 328 / 448; overflow: hidden; }
 .ticket { background: var(--carbon-950); color: var(--papel-50); padding: 20px 24px 22px; display: flex; flex-direction: column; gap: 12px; }
 .ticket__textos { display: flex; flex-direction: column; gap: 12px; }
 .ticket__fecha { color: var(--carbon-200); }
@@ -362,6 +362,8 @@ html:not(.reduce-motion) .cuenta__cifra { animation: cifra 0.24s ease-out; displ
 .visita__datos { display: flex; flex-direction: column; gap: 24px; }
 .visita__lista { padding-top: 16px; }
 .llegar { background: var(--kraft-200); box-shadow: inset 0 0 0 1.5px var(--carbon-900); padding: 36px; display: flex; flex-direction: column; gap: 24px; }
+.llegar__mapa { aspect-ratio: 4 / 3; box-shadow: inset 0 0 0 1.5px var(--carbon-900); overflow: hidden; }
+.llegar__mapa iframe { width: 100%; height: 100%; border: 0; display: block; filter: grayscale(.35) contrast(1.05); }
 .llegar__acciones { display: flex; flex-direction: column; gap: 12px; }
 .llegar__div { height: 1.5px; background: var(--carbon-900); }
 .llegar__val { display: flex; align-items: center; gap: 14px; }

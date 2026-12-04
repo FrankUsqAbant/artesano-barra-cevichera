@@ -35,7 +35,7 @@ export function Visitanos() {
         </div>
         <aside className="llegar" aria-label="Cómo llegar" data-reveal>
           <p className="t-etq-m acento">Cómo llegar</p>
-          <p className="t-cifra-m">{NEGOCIO.coords}</p>
+          <div className="llegar__mapa"><iframe title="Mapa: Pasaje Chepén 480, Barrio San José, Cajamarca" src="https://www.openstreetmap.org/export/embed.html?bbox=-78.5236%2C-7.1532%2C-78.5167%2C-7.1482&amp;layer=mapnik&amp;marker=-7.150698%2C-78.520146" loading="lazy" referrerPolicy="no-referrer" /></div>
           <p className="t-cuerpo-m">Pasaje Chepén 480, Barrio San José. Atención de mediodía: llega antes de las 16:00.</p>
           <div className="llegar__acciones">
             <Boton href={NEGOCIO.maps} flecha ancho>Abrir en Google Maps</Boton>
