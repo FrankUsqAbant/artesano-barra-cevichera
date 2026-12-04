@@ -61,7 +61,7 @@ function Ronda() {
     <article className="ronda" aria-labelledby="ronda-titulo" data-reveal>
       {/* Foto: portada de reel propio (langostinos, pulpo y pescado). Pendiente: permiso del negocio. */}
       <figure className="ronda__foto" data-reveal-foto>
-        <img src={asset('img/mariscos-ancho.webp')} alt="Langostinos, pulpo y pescado de la barra" width="640" height="560" loading="lazy" />
+        <img src={asset('img/ronda-mesa.webp')} alt="Ronda Marina servida en una mesa del patio de Artesano" width="960" height="840" loading="lazy" />
       </figure>
       <div className="ronda__cont">
         <p className="ronda__rotulos">

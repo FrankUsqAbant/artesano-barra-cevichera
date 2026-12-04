@@ -7,6 +7,7 @@ import { Boton, IcoMenu, IcoWa } from './ui';
 export const NAV = [
   { href: '#carta-del-dia', label: 'Carta del día' },
   { href: '#la-carta', label: 'La carta' },
+  { href: '#la-barra', label: 'La barra' },
   { href: '#visitanos', label: 'Visítanos' },
 ];
 
