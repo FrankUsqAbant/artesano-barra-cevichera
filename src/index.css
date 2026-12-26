@@ -274,7 +274,7 @@ html:not(.reduce-motion) .cuenta__cifra { animation: cifra 0.24s ease-out; displ
 .atajo:hover { transform: translateY(-2px); }
 .atajo__plato { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 .libro { display: flex; flex-direction: column; gap: 48px; }
-.bloque { scroll-margin-top: calc(var(--franja-h) + var(--cab-h) + 16px); }
+.bloque { scroll-margin-top: 8px; } /* el alto de la cabecera ya lo descuenta scroll-padding-top en html */
 .bloque__h { display: flex; align-items: baseline; gap: 16px; padding-bottom: 12px; border-bottom: 2px solid var(--carbon-900); margin-bottom: 8px; font-weight: inherit; }
 .bloque__nota { margin-left: auto; text-align: right; }
 .bloque__cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }
@@ -291,7 +291,7 @@ html:not(.reduce-motion) .cuenta__cifra { animation: cifra 0.24s ease-out; displ
   .carta__indice-in { gap: 24px; }
   .carta__cta { display: none; }
   .acordeones { border-top: 1.5px solid var(--carbon-900); }
-  .acc { border-bottom: 1.5px solid var(--carbon-900); scroll-margin-top: calc(var(--franja-h) + var(--cab-h) + 8px); }
+  .acc { border-bottom: 1.5px solid var(--carbon-900); scroll-margin-top: 0; }
   .acc__h { font: inherit; }
   .acc__btn { width: 100%; display: flex; align-items: center; gap: 12px; padding-block: 18px; text-align: left; }
   .acc__titulo { flex: 1 1 auto; min-width: 0; }

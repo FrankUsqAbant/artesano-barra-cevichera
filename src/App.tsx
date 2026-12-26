@@ -11,10 +11,12 @@ import { BarraPedido, HojaPedido } from './components/BarraPedido';
 import { Ladrillo } from './components/ui';
 import { PedidoProvider } from './lib/pedido';
 import { RelojProvider } from './lib/reloj';
+import { abrirEnlace } from './lib/enlace';
 import { initMotion } from './lib/motion';
 
 export default function App() {
   useEffect(() => initMotion(), []);
+  useEffect(() => abrirEnlace(), []);
   return (
     <RelojProvider>
       <PedidoProvider>
